@@ -36,6 +36,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Bumped Testcontainers from 1.21.3 to 1.21.4 (#91, @Jana1805)
 - Bumped the JaCoCo plugin from 0.8.14 to 0.8.16 (#19, @ahin042)
 - Bumped Spring Boot from 3.5.14 to 3.5.16 (#18, @ahin042)
 - Documented the oncebox version in the README (#104, @StarpawsLabs)
